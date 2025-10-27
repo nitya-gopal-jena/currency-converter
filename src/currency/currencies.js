@@ -1,0 +1,27 @@
+const currencies = [
+  { code: 'USD', name: 'United States', symbol: '$', rate: 1 },
+  { code: 'EUR', name: 'Euro', symbol: '€', rate: 0.8598 },
+  { code: 'INR', name: 'Indian Rupee', symbol: '₹', rate: 88.2166},
+  { code: 'GBP', name: 'British Pound', symbol: '£', rate: 0.75022 },
+  { code: 'JPY', name: 'Japanese Yen', symbol: '¥', rate: 152.785 },
+  { code: 'AUD', name: 'Australian Dollar', symbol: 'A$', rate: 1.5263 },
+  { code: 'CAD', name: 'Canadian Dollar', symbol: 'C$', rate: 1.39776 },
+  { code: 'CHF', name: 'Swiss Franc', symbol: 'CHF', rate: 0.7967 },
+  { code: 'CNY', name: 'Chinese Yuan', symbol: '¥', rate: 7.1063 },
+  { code: 'SGD', name: 'Singapore Dollar', symbol: 'S$', rate: 1.29734 },
+  { code: 'BRL', name: 'Brazil', symbol: 'R$', rate: 5.38989 },
+  { code: 'ZAR', name: 'South Africa', symbol: 'R', rate: 17.2402 },
+  { code: 'MXN', name: 'Mexico', symbol: '$', rate: 18.4483 },
+  { code: 'KRW', name: 'South Korea', symbol: '₩', rate: 1432.845 },
+  { code: 'RUB', name: 'Russia', symbol: '₽', rate: 79.3523 },
+  { code: 'NZD', name: 'New Zealand', symbol: 'NZ$', rate: 1.7366 },
+  { code: 'THB', name: 'Thailand', symbol: '฿', rate: 32.72 },
+  { code: 'MYR', name: 'Malaysia', symbol: 'RM', rate: 4.2149 },
+  { code: 'IDR', name: 'Indonesia', symbol: 'Rp', rate: 16615.8 },
+  { code: 'PHP', name: 'Philippines', symbol: '₱', rate: 58.8395 },
+  { code: 'TRY', name: 'Turkey', symbol: '₺', rate: 41.9515 },
+  { code: 'SAR', name: 'Saudi Arabia', symbol: 'ر.س', rate: 3.75021 },
+  { code: 'AED', name: 'United Arab Emirates', symbol: 'د.إ', rate: 3.6733 },
+];
+
+export default currencies;
